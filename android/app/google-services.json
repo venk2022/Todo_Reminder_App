@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "972527957189",
+    "project_id": "todoreminderapp-d637a",
+    "storage_bucket": "todoreminderapp-d637a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:972527957189:android:696390e16376faee0facac",
+        "android_client_info": {
+          "package_name": "com.example.to_do_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "972527957189-9dei2j8ka2s0nhupqls1b9dqfhonbmqe.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.to_do_app",
+            "certificate_hash": "6675beefdd506c10a6ef5124085ea6c99245b5ea"
+          }
+        },
+        {
+          "client_id": "972527957189-lgvu8p99h08o5qahcvdm3djiklhrp06n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQz1YQUogUafShwNh-dI7EAwYl0yhDsTg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "972527957189-lgvu8p99h08o5qahcvdm3djiklhrp06n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
